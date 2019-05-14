@@ -12,15 +12,14 @@
 
 ### Related Directory
 - Windows
-  - `c:¥Users¥%USER%¥.Node-RED-Desktop¥`
-  - `c:¥Users¥%USER%¥AppData¥Local¥Program¥Node-RED-Desktop¥`
-  - `c:¥Users¥%USER%¥AppData¥Remote¥Node-RED-Desktop¥`
-
+  - `%USERPROFILE%\.Node-RED-Desktop\`
+  - `%USERPROFILE%\AppData\Local\Programs\Node-RED-Desktop\`
+  - `%USERPROFILE%\AppData¥Roaming\Node-RED-Desktop\`
 
 - Mac
-  - `/Users/${USER}/.Node-RED-Desktop/`
-  - `/Users/${USER}/Library/Application Support/Node-RED-Desktop/`
-  - `/Users/${USER}/Library/Logs/Node-RED-Desktop/`
+  - `${HOME}/.Node-RED-Desktop/`
+  - `${HOME}/Library/Application Support/Node-RED-Desktop/`
+  - `${HOME}/Library/Logs/Node-RED-Desktop/`
 
 
 
