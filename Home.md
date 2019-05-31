@@ -13,7 +13,7 @@
 - Windows
   - `%USERPROFILE%\.Node-RED-Desktop\`
   - `%USERPROFILE%\AppData\Local\Programs\Node-RED-Desktop\`
-  - `%USERPROFILE%\AppData¥Roaming\Node-RED-Desktop\`
+  - `%USERPROFILE%\AppData\Roaming\Node-RED-Desktop\`
 
 - Mac
   - `${HOME}/.Node-RED-Desktop/`
