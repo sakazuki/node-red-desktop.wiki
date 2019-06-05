@@ -22,7 +22,7 @@
   - `${HOME}/Library/Logs/Node-RED-Desktop/`
 
 
-# Use some node using native module (ex. node-red-node-serialport)
+# Use node using native Node.js modules (ex. node-red-node-serialport)
 
 When you find such an error output in log,
 ```
@@ -37,6 +37,18 @@ the module (for instance, using `npm rebuild` or `npm install`).
 To fix it, you need some steps
 - Prerquired: node v12.x.x
 
+## When you have already installed `electron-build`
+
+- Click **[Tools]-[Rebuild...]**
+
+## When you have not installed `electron-build` yet
+
+- Click **[Tools]-[Add a remote node...]**
+- Input `electron-rebuild`, and click **[OK]**
+- Restart Node-RED-Desktop
+- Click **[Tools]-[Rebuild...]**
+
+## When you do above manually
 ```
 C:\Users\sakazuki>npm install -g electron-rebuild
 C:\Users\sakazuki>cd %USERPROFILE%\.Node-RED-Desktop
@@ -44,7 +56,6 @@ C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version 5.0.0
 √ Rebuild Complete
 C:\Users\sakazuki\.Node-RED-Desktop>
 ```
-
 Restart Node-RED-Desktop, then it will work well.
 
 
