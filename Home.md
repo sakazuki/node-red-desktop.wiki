@@ -41,13 +41,6 @@ To fix it, you need some steps
 
 - Click **[Tools]-[Rebuild...]**
 
-## When you have not installed `electron-build` yet
-
-- Click **[Tools]-[Add a remote node...]**
-- Input `electron-rebuild`, and click **[OK]**
-- Restart Node-RED-Desktop
-- Click **[Tools]-[Rebuild...]**
-
 ## When you do above manually
 ```
 C:\Users\sakazuki>npm install -g electron-rebuild
