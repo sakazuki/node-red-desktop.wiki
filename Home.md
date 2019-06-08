@@ -1,5 +1,7 @@
 # Environment Variables
 
+- The `NRD_` prefix means that Node-RED-Desktop uses them
+
 |Name|Description|
 |----|----|
 |NRD_LISTEN_IP=127.0.0.1|Node-RED server's listen IP|
