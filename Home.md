@@ -5,6 +5,8 @@
 |NRD_LISTEN_IP=127.0.0.1|Node-RED server's listen IP|
 |NRD_LISTEN_PORT=1880|Node-RED server's listen Port|
 |NRD_NGROK_START_ARGS=demo|When you define this, ngrok is started with the following command<br>`ngrok start --log=stdout ${NRD_NGROK_START_ARGS}`|
+|NRD_AUTO_REBUILD=false|Disable to auto execute electron-rebuild, even if "`was compiled against a different Node.js version using`" error occurs|
+|NRD_IP_ALLOWS=118.123.45.67,2001:db8:85a3:1:0:8a2e:370:7334|Allow to access admin page from specific ip addresses.|
 |NODE_DEBUG=Node-RED-Desktop-debug|show DevTools menu|
 |UPDATE_CHANNEL=dev|set update channel. (not supported yet)|
 
@@ -22,9 +24,10 @@
   - `${HOME}/Library/Logs/Node-RED-Desktop/`
 
 
-# Use node using native Node.js modules (ex. node-red-node-serialport)
+# Use node using native Node.js modules   
+(ex. node-red-node-serialport)
 
-When you find such an error output in log,
+You will find such an error output in log,
 ```
 [2019-05-25 12:05:35.946] [info]  - node-red-node-serialport:serial-port : Error: The module '\\?\C:\Users\sakazuki\.Node-RED-Desktop\node_modules\@serialport\bindings\build\Release\bindings.node'
 was compiled against a different Node.js version using
@@ -33,19 +36,18 @@ NODE_MODULE_VERSION 70. Please try re-compiling or re-installing
 the module (for instance, using `npm rebuild` or `npm install`).
 [2019-05-25 12:05:49.030]
 ```
+If you had already installed **[electron-rebuild](https://www.npmjs.com/package/electron-rebuild)**,  
+Node-RED-Desktop will fix this automatically.
 
-To fix it, you need some steps
+## How to fix this error manually
+
+You need some steps
 - Prerquired: node v12.x.x
 
-## When you have already installed `electron-build`
-
-- Click **[Tools]-[Rebuild...]**
-
-## When you do above manually
 ```
 C:\Users\sakazuki>npm install -g electron-rebuild
 C:\Users\sakazuki>cd %USERPROFILE%\.Node-RED-Desktop
-C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version 5.0.0
+C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version 5.0.2
 √ Rebuild Complete
 C:\Users\sakazuki\.Node-RED-Desktop>
 ```
