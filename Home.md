@@ -12,6 +12,31 @@
 |NODE_DEBUG=Node-RED-Desktop-debug|show DevTools menu|
 |UPDATE_CHANNEL=dev|set update channel. (not supported yet)|
 
+# Mac: PATH settings example in launchd
+
+```shell
+$ vi ~/Library/LaunchAgents/setenv.PATH.plist 
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  <plist version="1.0">
+  <dict>
+  <key>Label</key>
+  <string>setenv.PATH</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>sh</string>
+    <string>-c</string>
+    <string>/bin/launchctl setenv PATH ~/.nvm/versions/node/v12.3.1/bin:$PATH</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+</dict>
+</plist>
+
+$ launchctl load ~/Library/LaunchAgents/setenv.PATH.plist
+$ killall Dock
+```
+
 # Resources
 
 ### Related Directory
