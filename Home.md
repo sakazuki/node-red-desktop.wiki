@@ -26,7 +26,7 @@ $ vi ~/Library/LaunchAgents/setenv.PATH.plist
   <array>
     <string>sh</string>
     <string>-c</string>
-    <string>/bin/launchctl setenv PATH ~/.nvm/versions/node/v12.3.1/bin:$PATH</string>
+    <string>/bin/launchctl setenv PATH /home/sakazuki/.nvm/versions/node/v12.3.1/bin:$PATH</string>
   </array>
   <key>RunAtLoad</key>
   <true/>
