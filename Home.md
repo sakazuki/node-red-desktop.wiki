@@ -81,6 +81,11 @@ C:\Users\sakazuki\.Node-RED-Desktop>
 Restart Node-RED-Desktop, then it will work well.
 
 
+# How to get ngrok public url in flow
+
+- You can get a ngrok public url from **NGROK_URL** global variable
+
+
 # Procedure to setup the resource of this application.
 
 ### How to create icon files
