@@ -85,6 +85,20 @@ Restart Node-RED-Desktop, then it will work well.
 
 - You can get a ngrok public url from **NGROK_URL** global variable
 
+# How to use context storage
+
+Put the settings.js in userdir ( `%USERPROFILE%\.Node-RED-Desktop\settings.js` )
+
+```
+module.exports = {
+  contextStorage: {
+    default: {
+      module:"localfilesystem"
+    }
+  }
+}
+```
+- Node-RED-Desktop loads this user settings.js first, and override it with Node-RED-Desktop default settings.
 
 # Procedure to setup the resource of this application.
 
