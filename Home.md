@@ -74,7 +74,8 @@ You need some steps
 ```
 C:\Users\sakazuki>npm install -g electron-rebuild
 C:\Users\sakazuki>cd %USERPROFILE%\.Node-RED-Desktop
-C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version 5.0.2
+C:\Users\sakazuki>set ELECTRON_VERSION=11.2.1
+C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version %ELECTRON_VERSION%
 √ Rebuild Complete
 C:\Users\sakazuki\.Node-RED-Desktop>
 ```
