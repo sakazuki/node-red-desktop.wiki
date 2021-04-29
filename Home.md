@@ -69,12 +69,12 @@ Node-RED-Desktop will fix this automatically.
 ## How to fix this error manually
 
 You need some steps
-- Prerquired: node v12.x.x
+- Prerquired: node v14.x.x
 
 ```
 C:\Users\sakazuki>npm install -g electron-rebuild
 C:\Users\sakazuki>cd %USERPROFILE%\.Node-RED-Desktop
-C:\Users\sakazuki>set ELECTRON_VERSION=11.2.1
+C:\Users\sakazuki>set ELECTRON_VERSION=12.0.5
 C:\Users\sakazuki\.Node-RED-Desktop>electron-rebuild --version %ELECTRON_VERSION%
 √ Rebuild Complete
 C:\Users\sakazuki\.Node-RED-Desktop>
